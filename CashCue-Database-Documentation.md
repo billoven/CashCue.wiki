@@ -159,6 +159,3 @@ Enables **portfolio performance tracking**, reporting, and visualization.
 5. CashCue computes portfolio performance with **portfolio\_snapshot**.
 
 ---
-
-👉 Would you like me to also add a **diagram (ERD)** for this schema so you can visualize the relationships at a glance?
-

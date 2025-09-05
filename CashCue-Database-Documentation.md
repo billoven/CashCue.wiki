@@ -12,7 +12,7 @@ Each account may belong to a different broker or platform.
 * **id (INT, PK)** → Unique identifier of the broker account.
 * **name (VARCHAR 100)** → Descriptive broker name (e.g., “Boursorama PEA”, “Interactive Brokers”).
 * **account\_number (VARCHAR 50, UNIQUE)** → Broker’s account reference number.
-* **account\_type ** ENUM('PEA','CTO','PER','ASSURANCE_VIE','OTHER') → Type of account (PEA, standard brokerage/CTO, PER, Assurance Vie, or other)
+* **account\_type ENUM('PEA','CTO','PER','ASSURANCE_VIE','OTHER')** → Type of account (PEA, standard brokerage/CTO, PER, Assurance Vie, or other)
 * **currency (CHAR 3)** → Base account currency (default: `EUR`).
 * **created\_at (TIMESTAMP)** → Automatic timestamp when the account is created.
 

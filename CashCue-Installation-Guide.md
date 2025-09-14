@@ -96,7 +96,7 @@ cd cashcue
 
 The Makefile automatically ensures the cashcue system group exists:
 
-sudo make system-group
+<pre>sudo make system-group</pre>
 
 This group will be used for:
 
